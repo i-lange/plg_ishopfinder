@@ -37,7 +37,6 @@
     "test": "echo \"No automated tests yet\" && exit 0",
     "zip": "node pack.mjs"
   },
-  "packageManager": "pnpm@10.33.0",
   "engines": {
     "node": ">=24.0.0",
     "npm": ">=11.8.0",
