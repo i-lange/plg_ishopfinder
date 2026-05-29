@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="finder" method="upgrade">
+    <name>ishopfinder</name>
+    <author>Pavel Lange</author>
+    <creationDate>2025-06-22</creationDate>
+    <copyright>(C) 2025 Pavel Lange &lt;https://ilange.ru&gt;</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>pavel@ilange.ru</authorEmail>
+    <authorUrl>https://ilange.ru/en/contact</authorUrl>
+    <version>1.0.0</version>
+    <description>PLG_ISHOP_FINDER_XML_DESCRIPTION</description>
+    <scriptfile>script.php</scriptfile>
+    <namespace path="src">Joomla\Plugin\Finder\Ishopfinder</namespace>
+    <files>
+        <folder>services</folder>
+        <folder plugin="ishopfinder">src</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_finder_ishopfinder.ini</language>
+        <language tag="en-GB">language/en-GB/plg_finder_ishopfinder.sys.ini</language>
+        <language tag="ru-RU">language/ru-RU/plg_finder_ishopfinder.ini</language>
+        <language tag="ru-RU">language/ru-RU/plg_finder_ishopfinder.sys.ini</language>
+    </languages>
+    <changelogurl>https://update.ilange.ru/plg_ishopfinder/changelog.xml</changelogurl>
+    <updateservers>
+        <server type="extension" priority="1" name="ishopfinder">https://update.ilange.ru/plg_ishopfinder/updates.xml</server>
+    </updateservers>
+</extension>

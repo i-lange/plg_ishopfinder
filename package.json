@@ -1,0 +1,46 @@
+{
+  "name": "plg_ishopfinder",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pavel Lange",
+    "email": "pavel@ilange.ru",
+    "url": "https://ilange.ru"
+  },
+  "private": true,
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "description": "Finder Plugin for E-commerce Extension com_ishop for CMS Joomla! v6",
+  "keywords": [
+    "joomla",
+    "joomla 6",
+    "joomla-plugin",
+    "ecommerce",
+    "plg_ishopfinder"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/i-lange/plg_ishopfinder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/i-lange/plg_ishopfinder/issues"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "not dead",
+    "> 0.5%"
+  ],
+  "main": "",
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  },
+  "scripts": {
+    "test": "echo \"No automated tests yet\" && exit 0",
+    "zip": "node pack.mjs"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=11.8.0",
+    "pnpm": ">=10.3.0"
+  }
+}
